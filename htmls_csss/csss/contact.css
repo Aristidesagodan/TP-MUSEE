@@ -1,0 +1,123 @@
+body{
+    font-family: "Roboto", sans-serif;
+    background-color: azure;
+}
+
+.dw3{
+    border: 2px solid black;
+    text-align: center;
+    background-color: grey;
+    color: white;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    margin: 0;
+    text-shadow: 3px 3px 0 black;
+}
+
+.tac1{
+    display: flex;
+    justify-content: center;
+    border: 2px solid black;
+    flex-direction: row;
+    background-color: black;
+}
+
+.tac2{
+    padding-right: 15px;
+    font-size: 1em;
+    color:beige;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.tac3{
+    padding-left: 15px;
+    padding-right: 15px;
+    color:beige;
+    font-size: 1em;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.tac4{
+    color: beige;
+    padding-left: 15px;
+    padding-top: 15px;
+    padding-right: 15px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+}
+.oeuvcol{
+   padding-top: 10px;
+    font-size: 1em;
+    color:beige;
+    padding-left: 15px;
+    padding-bottom: 10px;  
+}
+
+
+h2{
+    text-align: center;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;  
+}
+
+fieldset{
+    background-color: white;
+    padding: 30px;
+    margin-left: 300px;
+    margin-right: 300px;
+    margin-bottom: 40px;
+    border-radius: 40px;
+    box-shadow: 6px 6px 0 black;
+}
+
+.lab1{
+    padding-bottom: 15px;
+}
+
+.lab2{
+    padding-bottom: 15px;
+    padding-top: 15px;
+}
+
+.lab3{
+    padding-bottom: 15px;
+    padding-top: 15px;
+}
+
+
+.tac7{
+    border: 2px solid black;
+    text-align: center;
+    background-color: black;
+    color:beige;
+    padding: 20px;
+}
+
+.tac6{
+    border: 2px solid gray;
+    height:20px;
+    background-color: white;
+    margin-left: 100px;
+    margin-right: 100px;
+}
+
+.frame{
+    display: flex;
+    border: 2px solid gray;
+    justify-content: center;
+    margin-left: 300px;
+    margin-right: 300px;
+    border-radius: 20px;
+    box-shadow: 6px 6px 0 black;   
+}
+
+.par{
+    text-align: center;
+}
+

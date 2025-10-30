@@ -1,0 +1,143 @@
+body{
+    font-family: "Roboto", sans-serif;
+    background-color: azure;
+}
+
+.dw2{
+    border: 2px solid black;
+    text-align: center;
+    background-color: grey;
+    color: white;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    margin: 0;
+    text-shadow: 3px 3px 0 black;
+}
+
+.col1{
+    display: flex;
+    flex-direction: row;
+    border: 2px solid black;
+    justify-content: center;
+    background-color: black;
+}
+
+.col2{
+    padding-right: 15px;
+    font-size: 1em;
+    color:beige;
+    padding-bottom: 10px;
+    padding-top: 10px;
+}
+
+.col3{
+    padding-top: 10px;
+    padding-left: 15px;
+    color:beige;
+    font-size: 1em;
+    padding-bottom: 10px;
+    padding-right: 15px;
+}
+
+.col4{
+    text-align: center;
+}
+
+.oeu5{
+    border: 2px solid gray;
+    padding-right: 15px;
+    padding-left: 10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin-left: 50px;
+    margin-bottom: 30px;
+    margin-right: 50px;
+    border-radius: 20px;
+    box-shadow: 6px 6px 0 black;
+}
+
+.col5{
+    width: 300px;
+    height: 300px;
+    float: left;
+    border-radius: 20px;
+    
+}
+
+.oeu1{
+    border:2px solid gray;
+    margin-left: 50px;
+    margin-right: 50px;
+    padding-left: 10px;
+    padding-top: 10px;
+    margin-bottom: 30px;
+    padding-bottom: 10px;
+    border-radius: 20px;
+    box-shadow: 6px 6px 0 black;
+
+}
+
+.col6{
+    width: 300px;
+    height: 300px;
+    float: left;
+    border-radius: 20px;
+    box-shadow: 3px 3px 0;    
+}
+
+.oeu4{
+    border: 2px solid gray;
+    margin-left: 50px;
+    padding-left: 10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin-bottom: 30px;
+    margin-right: 50px;
+    border-radius: 20px;
+    box-shadow: 6px 6px 0 black;
+}
+
+.col7{
+    width: 300px;
+    height: 300px;
+    float: left;
+    border-radius: 20px;
+    box-shadow: 3px 3px 0;
+       
+}
+
+.col8{
+    border: 2px solid black;
+    text-align: center;
+    background-color: black;
+    color:beige;
+    padding: 20px;
+}
+
+.oeu{
+    display: flex;
+    justify-content: center;
+    padding: 15px;
+    margin:15 px;
+    flex-direction: column;
+    
+}
+
+.oeu2{
+   margin-left: 10px;
+   padding-left: 50px;
+   text-align: center;
+   padding-top: 70px; 
+}
+
+.oeu3{
+    text-align: center;
+    padding-left: 50px; 
+}
+
+.cont{
+  padding-left: 15px; 
+  padding-top: 10px;
+  padding-bottom: 10px;
+  color: beige;
+}
